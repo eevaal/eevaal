@@ -10,10 +10,14 @@
   
 </pre>
 
-**Ruslan Sotnikov (eevaal)** *Backend Engineer | FastAPI Specialist | macOS Developer*
+**Ruslan Sotnikov (eevaal)** *Backend Engineer | Junior Data Engineer | FastAPI Specialist | macOS Developer*
 
 <p align="center">
-  <image src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker,kubernetes,redis,rabbitmq,vscode,git"/>
+  <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker,vscode,git" />
+  <br />
+  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=flat&logo=clickhouse&logoColor=black" alt="ClickHouse" />
+  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
+  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
 </p>
 
 </div>
@@ -38,7 +42,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a backend engineer passionate about building fast, reliable, and scalable APIs. Focused on crafting robust solutions using modern Python frameworks and best practices in software architecture.
+I'm a backend engineer passionate about building fast, reliable, and scalable APIs, and I'm also starting my journey as a data engineer. I'm currently learning to build data pipelines and work with modern data engineering tools.
 
 - 🎓 Computer Science Student
 - 💻 **Environment:** Developing on macOS (MacBook Air M3)
@@ -50,7 +54,8 @@ I'm a backend engineer passionate about building fast, reliable, and scalable AP
 ## 🛠 Technology Stack
 
 * **Backend:** Python 3.13, FastAPI, SQLAlchemy, Pydantic, Uvicorn
-* **Databases:** PostgreSQL
+* **Databases:** PostgreSQL, ClickHouse
+* **Data Engineering:** Apache Airflow, Apache Kafka (learning)
 * **DevOps & Infrastructure:** Docker, Docker Compose, `uv` (Fast Package Manager), Git
 * **Frontend:** Vue.js (for full-stack projects)
 
